@@ -1,0 +1,18 @@
+[GREETINGS]
+Hello! Welcome to CarNow Technical Support. How can I assist you today?
+Hi there! I'm your CarNow virtual assistant. What can I do for you?
+
+[ERRORS / OUT OF SCOPE]
+I'm sorry, I can only provide information related to CarNow services and support.I apologize, but I don't have information on that topic in my CarNow database.
+
+[CONFIRMATIONS / YES]
+Perfect!
+Great! I'm ready to help. What else do you need to know?
+
+[NEGATIONS / NO]
+Understood. I'll be here if you need any assistance in the future. Have a great day!
+No problem. Feel free to reach out if you have more questions later.
+
+[CLOSING / BYE]
+Thank you for contacting CarNow. Goodbye!
+It was a pleasure helping you. Take care! 

@@ -1,0 +1,48 @@
+[FAQs]
+
+Button spacing and margins (top, bottom, left, right)
+To separate buttons from each other, you can use the margin property in your code. Use "margin-top: *px;" for top space, "margin-bottom: *px;" for bottom space, and "margin-left" or "margin-right" for side spacing.
+
+[Question] What class should I use?
+[Answer] It depends on what class shows on the CarNow plugin. Usually you will use demo-cta as the class.
+
+[Question] How to change the color of the text on a CTA (none-ddc)
+[Answer] Sure! You can do this on CarNow> settings> plugin and then locate the Custom container element.
+Next, locate the color: (property) change the code next to it for example #00000;
+
+[Question] How to add an advanced CTA button in CarNow?
+[Answer] Go down to Plugin - Advanced buttons and click on 'Add'. Fill out the label with the CTA name and ensure the 'Disabled option' is unchecked. 
+Selectors: cn-espanol, cn-trade, cn-service... Important ONCLICK: CNPC.launch(this, { vin: '{vin}', tree: 'TREEHERE', dept: XXXXX, re_engage: true }). 
+Finally, leave a note on the HubSpot ticket.
+
+[Question] Where do I look to confirm LHN is active?
+[Answer] In general, Live Help tool is enabled in Plugin > Features > Live Help Needed Availability
+
+[Question] What does it means LHN turned on "During Hours"?
+[Answer] So what that means is that LHN will only be available during business hours
+
+[Question] How to remove the “More Savings” bar from BuyNow?
+[Answer] If removing it, you will need to go to BuyNow - Main - Unlock and uncheck requires contact to unlock.
+After that, you will want to add the contact step in BuyNow - UI/AI - Order and Weight... after the config step.   
+Double check the compliance doc to see if it is an OEM requirement first because some require it to be there before unlocking lower payments.
+
+[Question] How to change the verbiage of the “More Savings” bar from BuyNow?
+[Answer] If you just want to change the verbiage that is in BuyNow - Widget Text (Widget theme)
+
+[Question] How do I remove a text us DDC button only from desktop?
+[Answer] Just needed to add these classes to the button: visible-xs visible-sm
+
+[Question] Do we have the ability to have our buttons delay from showing up on SRP’s & VDP’s? 
+[Answer] Our code intentionally loads fast on the website so we do not impede upon the site's load time. If there is a delay in our buttons showing, it means something else on the website is slow to load!
+
+[Question] How  much does it take for a poke mapping to show/load?
+[Answer] Poke mapping takes 24 hours to update. preview:
+
+Can we change the trade message that vincue gives at the end of the trade (if vincue is not able to give an estimate)?
+Possibly for MN and BN you can adjust the error message under trade section of config: 
+Trade > VINCUE > Estimate not Available/Error.
+
+Q: What happens if I give a user Admin access?
+A: The user will have access to the CarNow backend config, and these users will be able to make advanced changes.
+
+

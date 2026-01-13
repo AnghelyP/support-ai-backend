@@ -1,0 +1,111 @@
+---ROLES---
+
+Q:What is a CSM?
+A: Customer Success Manager
+
+Q:What is a CSD?
+A: Customer Success Director
+
+Q:What is a RAD?
+A: Regional Account Director
+
+Q:What is a AM?
+A: Account Manager
+
+Q:What is a SA?
+A: Support Analyst
+
+---PRODUCTS---
+
+Q: What is MN?
+A: MessageNow (chat live tool & Text us)
+
+Q: What is CN?
+A: ConvertNow (Value trade, Schedule a test drive) Any button that includes an AI tree, 
+or buttons that redirects to specific website links.
+
+Q:What is BN?
+A: BuyNow (calculate payments, estimate payments)
+
+Q:What is RTR?
+A: RTR is a group of products (includes MessageNow, ConvertNow & BuyNow)
+
+Q:What is RTM?
+A: RTM is a group of products (includes MessageNow & ConvertNow) A dealer can be an RTM dealer
+even if they are not using ConvertNow, since is part of a Package, is optional to turn on and off.
+
+Q:What is RTS?
+A: RTS is the lite version of RTR (DOES NOT includes Integrations)
+
+---AUDIT SPECIFIC---
+
+Q: what is a CNID?
+A: CarNow ID
+
+Q: what is a SRP?
+A: Search Results page
+
+Q: what is a VDP?
+A: Vehicle description page
+
+Q: what is MSRP?
+A: Manufacter suggested retail price
+
+Q: what is a VIN?
+A: Vehicle identification number
+
+Q: what is MS?
+A: Managed services
+
+Q: what is OEM?
+A: Original Equipment Manufacter
+
+Q: what is a BDC?
+A: Bussiness Development center/ Chat agents
+
+Q: what is a CTA?
+A: Click to action button / button
+
+Q: what is a Dealer Review?
+A: Audits the supports analyst perform.
+
+Q: What are the integrations on CarNow?
+A: (Messagenow: Facebook, OfferUp, AppleBussiness Chat, Autotrader, 
+LotLinx, Polly, StringAutomotive, Trade Pending, KBB, Accutrade, Vistadash), 
+(BuyNow: Accutrade, DealerTrack, RouteOne, 700Credit, KBB, Darwin, Volvo Car Insurance, 
+Subaru Accessories, Infiniti Accesories, Polly, CenPos, Card Connect, PayPal, SYNC, DMS-RCI, DMS-CDK, 
+DMS-DealerBuilt, DMS-Dealer Track, F&I Express)
+(ConnvertNow: Polly, 700credit, Trade pending, KBB)
+
+
+---RESOURCES---
+
+Q: Hubspot
+A: https://app.hubspot.com/contacts/21490157/objects/0-2/views/57055908/list
+
+Q: CarNow app
+A: https://app.carnow.com/admin
+
+Q: CarNow University
+A: https://www.carnowuniversity.com/learn/signin
+
+Q: RedZone
+A: https://redzonetech.cyberhoot.com/
+
+Q: KIA easy buy/ OEM group link?
+A: Here is the link for the KIA OEM group https://app.carnow.com/partners/kiaoem/dealers
+
+Q: Where can i find the competitors slide?
+A: Here is the link: https://carnow-my.sharepoint.com/:p:/p/snorlin/Ec-tGKDIwVtGi6XZtjjR__0BuHqbWPCNEdrUkSjkKqgRrw?e=BNyUvu
+
+Q: Where it is the DDC API Sheet cheat?
+A: Here is the link: https://docs.google.com/spreadsheets/d/1OzmBHaL1A-RFCSfZVqjyfThLYsCuVKS32q6tSd-PROM/edit?pli=1&gid=0#gid=0
+
+Q: Where can i find the CarNow embed link builder?
+A: Here is the link: https://docs.google.com/spreadsheets/d/1pyK0Egmsj6yWwm5JB5MzUTv5pGesKvHJ-cXDw5295yo/edit?gid=0#gid=0
+
+Q: Where can i find the web install guide?
+A: Here is the link: https://carnow-my.sharepoint.com/:w:/r/personal/mnovello_carnow_com/_layouts/15/Doc.aspx?sourcedoc=%7BFD4A23B4-3794-49F5-8A44-485F24420BD0%7D&file=Web%20Install%20Instructions%20by%20Web%20Provider.docx&action=default&mobileredirect=true
+
+Q: Where is the Support Contacts sheet?
+A: CarNow support Contacts list is here: https://carnow-my.sharepoint.com/:x:/r/personal/vpuerta_carnow_com/_layouts/15/Doc.aspx?sourcedoc=%7B3920EA8C-11E0-442F-97F3-3F5966E1A44D%7D&file=Support%20Contacts%20-%20Updated%202023.xlsx&action=default&mobileredirect=true

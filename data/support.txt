@@ -1,0 +1,92 @@
+
+---QUESTION---
+Accutrade is not working, what should I check? 
+---ANSWER---
+Make sure were using the correct tree for Accutrade.
+Second, for Accutrade to work in a decision tree, we also have to add the Accutrade ID and enable it in BuyNow. Lastly, we need to add this dealership to the Showroom group. I would give it a few hours and test again - sometimes it takes a bit to update.
+
+
+
+Q:How do I apply a % discount on all leases/finance on BuyNow?
+A:That will need to be adjusted on BuyNow > BuyNow pricing> Deeal type Specific Adjustments. 
+Identify the type of deal, Action taken (Substract -)> Field (Custom)> Value (#)> Type (Percentage) BuyNow example: https://i.ibb.co/0jSsXKtN/image-5.png
+
+
+---QUESTION---
+If I need to do a % or $ discount to ONLY some models on BuyNow. How do I do that?
+---ANSWER---
+BN > Main > Price Adjustment. Select the year, make and model > Deal type that applies and Type of Adjustment
+Substract (-) for discounts. Field (custom)> Type (Ammount or percentage) and lastly select (no expiration or set an expiration date)
+
+---QUESTION---
+Can we do a partial percent? like 1.8% or 1.5%
+---ANSWER---
+No, only whole numbers. If you enter a decimal the system will round up or down the value.
+### END SECTION ###
+
+
+---QUESTION---
+Can we do a partial percent? like 1.8% or 1.5%
+---ANSWER---
+No, only whole numbers. If you enter a decimal the system will round up or down the value.
+
+ How can I have a group report created?
+1.Go to config > All Other Groups
+2.Add Group (only if it doesn't already exist)
+3.Find your newly created group
+4.Add dealership CNIDs to it
+5.Wait 24 hours
+Here is the group link: https://app.carnow.com/admin/groups
+
+
+---QUESTION---
+What class should I use for a deeplink?
+---ANSWER---
+If you are implementing a deep link CTA, you should use the cn-buy-now class.
+
+```html
+<style>
+.cn-buy-now{
+}
+</style>
+```
+
+---QUESTION---
+How do I configure a Deeplink on DDC?
+---ANSWER---
+For DDC sites, this is most likely the code you will always use:
+
+```html
+<div>
+<a class="btn btn-block btn-sm btn-default btn-primary cn-buy-now" data-vin="{vin}" drtstp="trade-in">Trade Value</a>
+</div>
+<style>
+.cn-bn1{
+display: none !important;
+}
+</style>
+```
+REMEBER: This will go coded in the pricing section. 
+
+
+---QUESTION---
+How to implement the Non-DDC Text Us button? 
+---ANSWER---
+You will need to use this code: 
+
+```html
+<div>
+<a class="class" onclick="CarNowPlugin.showSmsContactForm(this,'cncb11_sms_form');
+return false;" data-index="10000" 
+data-name="Custom Tree Button">TEXT US</a>
+</div>
+```
+
+### KIA EASY BUY ###
+---QUESTION---
+What's the link for the KIA easy buy/ OEM group?
+---ANSWER---
+Here is the link for the KIA OEM group https://app.carnow.com/partners/kiaoem/dealers
+
+Q: Do I need to change .ddc-cn-container to .cn-button-container in order for them to see the buttons on their staging server?
+A: Yes

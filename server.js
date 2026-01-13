@@ -1,3 +1,5 @@
+
+require("dotenv").config();
 console.log("🚀 STARTING SERVER...");
 
 const express = require("express");
@@ -6,14 +8,15 @@ const path = require("path");
 const Groq = require("groq-sdk");
 
 const groq = new Groq({
-  apiKey: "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"
+  apiKey: process.env.GROQ_API_KEY
 });
 
 const app = express();
 app.use(express.json());
 
-const PORT = 5000;
-const dataPath = path.join(__dirname, "../data");
+const PORT = process.env.PORT || 5000;
+const dataPath = path.join(__dirname, "data");
+
 
 function loadKnowledge() {
   const files = ["clientmessage.txt", "docs.txt", "faqs.txt", "support.txt", "definitions.txt"];
