@@ -1,8 +1,10 @@
 
 require("dotenv").config();
 console.log("🚀 STARTING SERVER...");
+console.log("SERVER VERSION 1.2");
 
 const express = require("express");
+const cors = require("cors"); // Asegúrate de haber hecho 'npm install cors'
 const fs = require("fs");
 const path = require("path");
 const Groq = require("groq-sdk");
@@ -12,6 +14,7 @@ const groq = new Groq({
 });
 
 const app = express();
+app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 5000;
@@ -38,7 +41,13 @@ app.get("/", (req, res) => {
 });
 
 app.post("/ask", async (req, res) => {
-  const { question } = req.body;
+  const question = req.body.question || req.body.text;
+
+  if (!question) {
+  return res.status(400).json({ answer: "No question provided" });
+}
+
+
   const knowledgeBase = loadKnowledge();
 
   try {

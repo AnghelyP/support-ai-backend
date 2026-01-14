@@ -82,11 +82,6 @@ data-name="Custom Tree Button">TEXT US</a>
 </div>
 ```
 
-### KIA EASY BUY ###
----QUESTION---
-What's the link for the KIA easy buy/ OEM group?
----ANSWER---
-Here is the link for the KIA OEM group https://app.carnow.com/partners/kiaoem/dealers
 
 Q: Do I need to change .ddc-cn-container to .cn-button-container in order for them to see the buttons on their staging server?
 A: Yes
